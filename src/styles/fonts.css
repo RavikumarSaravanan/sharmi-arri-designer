@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+:root {
+	--calligraphy-font: 'Great Vibes', cursive;
+}
+
+.calligraphy {
+	font-family: var(--calligraphy-font);
+	letter-spacing: 0.5px;
+}
